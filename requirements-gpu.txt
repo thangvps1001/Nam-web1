@@ -1,0 +1,8 @@
+# GPU NVIDIA (CUDA 12.8 — driver NVIDIA 570 trở lên, card RTX 20xx/30xx/40xx/50xx)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+torchaudio==2.8.0
+-r requirements.txt
+vieneu[cuda]==3.8.6
+# watermark AI không nghe thấy (MIT)
+resemble-perth==1.0.1
